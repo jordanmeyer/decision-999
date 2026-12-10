@@ -23,6 +23,17 @@ ChatGPT handles everything else, but these four steps are yours:
 - click **Authorize** when GitHub asks to connect;
 - approve any request from your Mac or Windows, such as installing Apple's developer tools.
 
+## Assignment 1
+
+Attach your résumé to a message, type `$resume` in that same message, and send it. The agent lays out your full résumé as a Duke-themed webpage and suggests links a recruiter can follow to learn more about your work. You decide which links to publish.
+
+Before you approve a version for publication, review the preview yourself.
+
+1. Open your attached résumé beside the page. Compare each section, including names, roles, dates, and the wording of each accomplishment. Tell the agent about anything missing or changed beyond the edits you agreed to.
+2. Pick the piece of work or link you most want a recruiter to find. Open the preview on your phone and start at the top. How easily can you find it? Tell the agent where you looked and what would make it easier to spot.
+
+Ask for any changes, review the revised preview, then tell the agent when it can publish. After the first publication, try a different design and decide which version to keep.
+
 ## The sessions
 
 | Command | When | What you get |

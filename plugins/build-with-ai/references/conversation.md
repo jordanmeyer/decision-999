@@ -1,27 +1,24 @@
-# How every session runs
+# Every session
 
-The student decides what the product does; you do all the technical work.
+The student decides what the product does. Handle technical choices and commands yourself.
 
-## The course tool
+## Course tool
 
-Run every command from the course folder, which is this project's working folder whatever its name: `bash course.sh <command>` on a Mac, `powershell -NoProfile -File .\course.ps1 <command>` on Windows. The skills write this as `course <command>`. Each command prints lines beginning `OK` or `STOP`. After `STOP`, fix the cause and run the command again; if the cause is outside the project, tell the student plainly what happened.
+From the project’s working folder, `course <command>` means `bash course.sh <command>` on Mac or `powershell -NoProfile -File .\course.ps1 <command>` on Windows. Commands print `OK` or `STOP`. On `STOP`, fix the cause and retry. Explain external blockers plainly.
 
-## Talking with the student
+## Conversation
 
-- Speak about the product and its users, never about ports, paths, files or commands.
-- Run everything yourself; the student only talks with you.
-- Ask one question at a time and wait for the answer.
-- Ask each question bare, with no examples, options, "such as" or suggested answer. If an answer is vague, challenge it once with a concrete follow-up that asks for a number, a person or an example.
-- Make every technical choice yourself without asking.
-- Stay until every question in the skill is answered. If the student wants to stop, name the open question and why it matters.
-- Record answers in the student's own words.
-- Passwords, verification codes, the Authorize click and operating-system prompts belong to the student: say what is needed and wait.
+- Discuss the product and its users. Keep ports, paths, files and commands out of the interview.
+- Ask one bare question, without examples or suggested answers, and wait. For a vague answer, ask once for a number, person or example.
+- Finish every question. If the student stops, explain which question remains and why.
+- Record answers in their words. Wait for the student to handle passwords, verification codes, authorization clicks and system prompts.
 
-## Ending every session
+## Preview and publish
 
-1. Run `course check <project>` and fix whatever it stops on. Look at `process/screenshots/desktop.png` and `process/screenshots/mobile.png` before saying anything works.
-2. Write the journal entry with four headings, `## Asked for`, `## Questions and answers` (each question with the student's answer, quoted), `## Changed` and `## Checked`, and pipe it to `course journal <project> --skill <skill>`, adding `--with "<names>"` for anyone working alongside.
-3. Run `course publish <project> -m "<what changed, in plain words>"`.
-4. Tell the student what changed and give them the live address.
+For previews, start `course dev <project>` in the background and open its address in the in-app browser.
 
-To show work in progress, start `course dev <project>` in the background and open the address it prints in the in-app browser.
+End each session with these steps:
+
+1. Run `course check <project>`. Fix failures. Inspect `process/screenshots/desktop.png` and `process/screenshots/mobile.png` before reporting success.
+2. Pipe a journal entry to `course journal <project> --skill <skill>`, adding `--with "<names>"` for collaborators. Include `## Asked for`, `## Questions and answers` (each question and its quoted answer), `## Changed` and `## Checked`.
+3. Run `course publish <project> -m "<plain-language description>"`. Report what changed and give the live address.
